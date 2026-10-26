@@ -1,0 +1,19 @@
+{
+  "values": {
+    "ru_expansion:dead_steppe_shrub": {
+      "chance": 0.3
+    },
+    "ru_expansion:medium_grass": {
+      "chance": 0.3
+    },
+    "ru_expansion:sandy_grass": {
+      "chance": 0.3
+    },
+    "ru_expansion:small_desert_shrub": {
+      "chance": 0.3
+    },
+    "ru_expansion:stone_bud": {
+      "chance": 0.3
+    }
+  }
+}

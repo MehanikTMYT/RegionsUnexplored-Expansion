@@ -1,0 +1,20 @@
+plugins {
+ id 'java-library'
+ id 'net.neoforged.moddev' version '2.0.147'
+}
+version = '1.0.1-26.1.2-port.1'
+group = 'dev.ru_expansion'
+base { archivesName = 'ru-expansion-26.1.2' }
+java.toolchain.languageVersion = JavaLanguageVersion.of(25)
+neoForge {
+ version = '26.1.2.122'
+ mods { ru_expansion { sourceSet sourceSets.main } }
+ runs {
+  server { server(); programArgument '--nogui' }
+  client { client() }
+ }
+}
+dependencies {
+ implementation files('../RU-official/regions-unexplored-0.7.0+beta4-neoforge-26.1+fleet.1.jar')
+}
+jar { manifest { attributes('Implementation-Version': project.version) } }

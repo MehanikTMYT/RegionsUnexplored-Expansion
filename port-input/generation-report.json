@@ -1,0 +1,690 @@
+{
+  "restored_blocks": [
+    "dead_steppe_shrub",
+    "medium_grass",
+    "sandy_grass",
+    "small_desert_shrub",
+    "stone_bud"
+  ],
+  "restored_features": [
+    "fallen_blob_tree",
+    "fallen_snow_tree",
+    "fen_cattail",
+    "pine_tree",
+    "rock",
+    "shrub",
+    "tree_shrub",
+    "water_cattail"
+  ],
+  "vanilla_imports": [
+    {
+      "registry": "placed_feature",
+      "id": "minecraft:seagrass_simple"
+    },
+    {
+      "registry": "configured_feature",
+      "id": "minecraft:patch_cactus"
+    },
+    {
+      "registry": "configured_feature",
+      "id": "minecraft:seagrass_simple"
+    }
+  ],
+  "ru_modifier_overrides": [
+    "vanilla_changes/badlands_saguaros.json",
+    "vanilla_changes/badlands_steppe_grass.json",
+    "vanilla_changes/beach_palm_trees.json",
+    "vanilla_changes/birch_orange_coneflowers.json",
+    "vanilla_changes/desert_sandy_grass.json",
+    "vanilla_changes/forest_flowers.json",
+    "vanilla_changes/jungle_bamboo_trees.json",
+    "vanilla_changes/jungle_elephant_ears.json",
+    "vanilla_changes/jungle_hibiscuses.json",
+    "vanilla_changes/mangrove_flowering_lilies.json",
+    "vanilla_changes/plains_bushes.json",
+    "vanilla_changes/remove_mangrove_lily_pads.json",
+    "vanilla_changes/remove_snowy_plains_grass.json",
+    "vanilla_changes/remove_snowy_taiga_grass.json",
+    "vanilla_changes/remove_swamp_trees.json",
+    "vanilla_changes/savanna_bushes.json",
+    "vanilla_changes/shrub_group/bamboo_jungle.json",
+    "vanilla_changes/shrub_group/birch_forest.json",
+    "vanilla_changes/shrub_group/cherry_grove.json",
+    "vanilla_changes/shrub_group/dark_forest.json",
+    "vanilla_changes/shrub_group/flower_forest.json",
+    "vanilla_changes/shrub_group/forest.json",
+    "vanilla_changes/shrub_group/jungle.json",
+    "vanilla_changes/shrub_group/mangrove_swamp.json",
+    "vanilla_changes/shrub_group/old_growth_birch_forest.json",
+    "vanilla_changes/shrub_group/old_growth_pine_taiga.json",
+    "vanilla_changes/shrub_group/old_growth_spruce_taiga.json",
+    "vanilla_changes/shrub_group/taiga.json",
+    "vanilla_changes/shrub_group/windswept_forest.json",
+    "vanilla_changes/snowy_frozen_grass.json",
+    "vanilla_changes/swamp_cattails.json",
+    "vanilla_changes/swamp_willow_trees.json",
+    "vanilla_changes/taiga_purple_coneflowers.json"
+  ],
+  "feature_order_adjustments": [
+    {
+      "step": 6,
+      "before": "ru_expansion:legacy/ru/disk_gravel",
+      "after": "minecraft:ore_diamond_medium"
+    },
+    {
+      "step": 6,
+      "before": "ru_expansion:legacy/ru/disk_gravel",
+      "after": "minecraft:ore_diamond_medium"
+    },
+    {
+      "step": 6,
+      "before": "ru_expansion:legacy/ru/disk_gravel",
+      "after": "minecraft:ore_diamond_medium"
+    },
+    {
+      "step": 6,
+      "before": "ru_expansion:legacy/ru/disk_gravel",
+      "after": "minecraft:ore_diamond_medium"
+    },
+    {
+      "step": 6,
+      "before": "minecraft:ore_emerald",
+      "after": "minecraft:ore_diamond_medium"
+    },
+    {
+      "step": 6,
+      "before": "ru_expansion:legacy/ru/disk_gravel",
+      "after": "minecraft:ore_diamond_medium"
+    },
+    {
+      "step": 6,
+      "before": "ru_expansion:legacy/ru/disk_gravel",
+      "after": "minecraft:ore_diamond_medium"
+    },
+    {
+      "step": 6,
+      "before": "ru_expansion:legacy/ru/disk_gravel",
+      "after": "minecraft:ore_diamond_medium"
+    },
+    {
+      "step": 6,
+      "before": "ru_expansion:legacy/ru/disk_gravel",
+      "after": "minecraft:ore_diamond_medium"
+    },
+    {
+      "step": 6,
+      "before": "ru_expansion:legacy/ru/disk_gravel",
+      "after": "minecraft:ore_diamond_medium"
+    },
+    {
+      "step": 6,
+      "before": "ru_expansion:legacy/ru/disk_gravel",
+      "after": "minecraft:ore_diamond_medium"
+    },
+    {
+      "step": 6,
+      "before": "ru_expansion:legacy/ru/disk_gravel",
+      "after": "minecraft:ore_diamond_medium"
+    },
+    {
+      "step": 6,
+      "before": "ru_expansion:legacy/ru/disk_gravel",
+      "after": "minecraft:ore_diamond_medium"
+    },
+    {
+      "step": 6,
+      "before": "ru_expansion:legacy/ru/disk_gravel",
+      "after": "minecraft:ore_diamond_medium"
+    },
+    {
+      "step": 6,
+      "before": "ru_expansion:legacy/ru/disk_gravel",
+      "after": "minecraft:ore_diamond_medium"
+    },
+    {
+      "step": 6,
+      "before": "ru_expansion:legacy/ru/disk_gravel",
+      "after": "minecraft:ore_diamond_medium"
+    },
+    {
+      "step": 6,
+      "before": "ru_expansion:legacy/ru/disk_gravel",
+      "after": "minecraft:ore_diamond_medium"
+    },
+    {
+      "step": 6,
+      "before": "ru_expansion:legacy/ru/disk_gravel",
+      "after": "minecraft:ore_diamond_medium"
+    },
+    {
+      "step": 6,
+      "before": "ru_expansion:legacy/ru/disk_gravel",
+      "after": "minecraft:ore_diamond_medium"
+    },
+    {
+      "step": 6,
+      "before": "minecraft:ore_emerald",
+      "after": "minecraft:ore_diamond_medium"
+    },
+    {
+      "step": 6,
+      "before": "minecraft:disk_gravel",
+      "after": "minecraft:ore_diamond_medium"
+    },
+    {
+      "step": 6,
+      "before": "ru_expansion:legacy/ru/disk_gravel",
+      "after": "minecraft:ore_diamond_medium"
+    },
+    {
+      "step": 6,
+      "before": "ru_expansion:legacy/ru/disk_gravel",
+      "after": "minecraft:ore_diamond_medium"
+    },
+    {
+      "step": 6,
+      "before": "ru_expansion:legacy/ru/disk_gravel",
+      "after": "minecraft:ore_diamond_medium"
+    },
+    {
+      "step": 6,
+      "before": "minecraft:disk_clay",
+      "after": "minecraft:ore_diamond_medium"
+    },
+    {
+      "step": 6,
+      "before": "ru_expansion:legacy/ru/disk_gravel",
+      "after": "minecraft:ore_diamond_medium"
+    },
+    {
+      "step": 6,
+      "before": "ru_expansion:legacy/ru/disk_gravel",
+      "after": "minecraft:ore_diamond_medium"
+    },
+    {
+      "step": 6,
+      "before": "ru_expansion:legacy/ru/disk_gravel",
+      "after": "minecraft:ore_diamond_medium"
+    },
+    {
+      "step": 6,
+      "before": "ru_expansion:legacy/ru/disk_gravel",
+      "after": "minecraft:ore_diamond_medium"
+    },
+    {
+      "step": 6,
+      "before": "ru_expansion:legacy/ru/disk_gravel",
+      "after": "minecraft:ore_diamond_medium"
+    },
+    {
+      "step": 6,
+      "before": "ru_expansion:legacy/ru/disk_gravel",
+      "after": "minecraft:ore_diamond_medium"
+    },
+    {
+      "step": 6,
+      "before": "ru_expansion:legacy/ru/disk_gravel",
+      "after": "minecraft:ore_diamond_medium"
+    },
+    {
+      "step": 6,
+      "before": "ru_expansion:legacy/ru/disk_gravel",
+      "after": "minecraft:ore_diamond_medium"
+    },
+    {
+      "step": 6,
+      "before": "ru_expansion:legacy/ru/disk_gravel",
+      "after": "minecraft:ore_diamond_medium"
+    },
+    {
+      "step": 6,
+      "before": "ru_expansion:legacy/ru/disk_gravel",
+      "after": "minecraft:ore_diamond_medium"
+    },
+    {
+      "step": 6,
+      "before": "ru_expansion:legacy/ru/disk_gravel",
+      "after": "minecraft:ore_diamond_medium"
+    },
+    {
+      "step": 6,
+      "before": "ru_expansion:legacy/ru/disk_gravel",
+      "after": "minecraft:ore_diamond_medium"
+    },
+    {
+      "step": 6,
+      "before": "minecraft:ore_emerald",
+      "after": "minecraft:ore_diamond_medium"
+    },
+    {
+      "step": 6,
+      "before": "ru_expansion:legacy/ru/disk_gravel",
+      "after": "minecraft:ore_diamond_medium"
+    },
+    {
+      "step": 6,
+      "before": "ru_expansion:legacy/ru/disk_gravel",
+      "after": "minecraft:ore_diamond_medium"
+    },
+    {
+      "step": 6,
+      "before": "ru_expansion:legacy/ru/disk_gravel",
+      "after": "minecraft:ore_diamond_medium"
+    },
+    {
+      "step": 6,
+      "before": "ru_expansion:legacy/ru/disk_gravel",
+      "after": "minecraft:ore_diamond_medium"
+    },
+    {
+      "step": 6,
+      "before": "ru_expansion:ore_peat_mud",
+      "after": "minecraft:ore_diamond_medium"
+    },
+    {
+      "step": 6,
+      "before": "ru_expansion:legacy/ru/disk_gravel",
+      "after": "minecraft:ore_diamond_medium"
+    },
+    {
+      "step": 6,
+      "before": "ru_expansion:legacy/ru/disk_gravel",
+      "after": "minecraft:ore_diamond_medium"
+    },
+    {
+      "step": 6,
+      "before": "minecraft:ore_emerald",
+      "after": "minecraft:ore_diamond_medium"
+    },
+    {
+      "step": 6,
+      "before": "minecraft:ore_emerald",
+      "after": "minecraft:ore_diamond_medium"
+    },
+    {
+      "step": 6,
+      "before": "minecraft:ore_emerald",
+      "after": "minecraft:ore_diamond_medium"
+    },
+    {
+      "step": 6,
+      "before": "ru_expansion:legacy/ru/disk_gravel",
+      "after": "minecraft:ore_diamond_medium"
+    },
+    {
+      "step": 6,
+      "before": "ru_expansion:legacy/ru/disk_gravel",
+      "after": "minecraft:ore_diamond_medium"
+    },
+    {
+      "step": 9,
+      "before": "ru_expansion:dead_tree_shrub_short_on_stone_rare",
+      "after": "minecraft:patch_dry_grass_badlands"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:patch_sugar_cane",
+      "after": "minecraft:patch_pumpkin"
+    },
+    {
+      "step": 9,
+      "before": "ru_expansion:jungle_shrub_bamboo_jungle",
+      "after": "minecraft:patch_firefly_bush_near_water"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:patch_sugar_cane",
+      "after": "minecraft:patch_pumpkin"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:patch_sugar_cane",
+      "after": "minecraft:patch_pumpkin"
+    },
+    {
+      "step": 9,
+      "before": "ru_expansion:fallen_birch_tree",
+      "after": "minecraft:wildflowers_birch_forest"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:patch_sugar_cane",
+      "after": "minecraft:patch_pumpkin"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:kelp_cold",
+      "after": "minecraft:patch_firefly_bush_near_water"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:patch_sugar_cane",
+      "after": "minecraft:patch_pumpkin"
+    },
+    {
+      "step": 9,
+      "before": "ru_expansion:fallen_dark_oak_tree",
+      "after": "minecraft:patch_leaf_litter"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:patch_sugar_cane",
+      "after": "minecraft:patch_pumpkin"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:kelp_cold",
+      "after": "minecraft:patch_firefly_bush_near_water"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:patch_sugar_cane",
+      "after": "minecraft:patch_pumpkin"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:patch_sugar_cane",
+      "after": "minecraft:patch_pumpkin"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:patch_sugar_cane",
+      "after": "minecraft:patch_pumpkin"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:kelp_warm",
+      "after": "minecraft:patch_firefly_bush_near_water"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:patch_sugar_cane",
+      "after": "minecraft:patch_pumpkin"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:kelp_cold",
+      "after": "minecraft:patch_firefly_bush_near_water"
+    },
+    {
+      "step": 9,
+      "before": "ru_expansion:desert_vegetation",
+      "after": "minecraft:patch_dry_grass_desert"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:patch_sugar_cane",
+      "after": "minecraft:patch_pumpkin"
+    },
+    {
+      "step": 9,
+      "before": "ru_expansion:dead_tree_shrub_short_on_stone_rare",
+      "after": "minecraft:patch_dry_grass_badlands"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:patch_sugar_cane",
+      "after": "minecraft:patch_pumpkin"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:patch_sugar_cane",
+      "after": "minecraft:patch_pumpkin"
+    },
+    {
+      "step": 9,
+      "before": "ru_expansion:birch_tree_aspen_tall_sparse",
+      "after": "minecraft:trees_birch_and_oak_leaf_litter"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:patch_sugar_cane",
+      "after": "minecraft:patch_pumpkin"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:patch_sugar_cane",
+      "after": "minecraft:patch_pumpkin"
+    },
+    {
+      "step": 9,
+      "before": "ru_expansion:legacy/ru/rock_on_gravel",
+      "after": "minecraft:patch_bush"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:patch_sugar_cane",
+      "after": "minecraft:patch_pumpkin"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:patch_sugar_cane",
+      "after": "minecraft:patch_pumpkin"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:patch_sugar_cane",
+      "after": "minecraft:patch_pumpkin"
+    },
+    {
+      "step": 9,
+      "before": "ru_expansion:legacy/ru/palm_jungle_shrub_mix",
+      "after": "minecraft:patch_firefly_bush_near_water"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:patch_sugar_cane",
+      "after": "minecraft:patch_pumpkin"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:kelp_warm",
+      "after": "minecraft:patch_firefly_bush_near_water"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:patch_sugar_cane",
+      "after": "minecraft:patch_pumpkin"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:patch_sugar_cane",
+      "after": "minecraft:patch_pumpkin"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:kelp_cold",
+      "after": "minecraft:patch_firefly_bush_near_water"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:patch_sugar_cane",
+      "after": "minecraft:patch_pumpkin"
+    },
+    {
+      "step": 9,
+      "before": "ru_expansion:birch_shrub_mix",
+      "after": "minecraft:wildflowers_birch_forest"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:patch_sugar_cane",
+      "after": "minecraft:patch_pumpkin"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:patch_berry_common",
+      "after": "ru_expansion:legacy/ru/oak_bush_sparse"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:patch_sugar_cane",
+      "after": "minecraft:patch_pumpkin"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:patch_berry_common",
+      "after": "ru_expansion:legacy/ru/oak_bush_sparse"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:patch_sugar_cane",
+      "after": "minecraft:patch_pumpkin"
+    },
+    {
+      "step": 9,
+      "before": "ru_expansion:oak_tree_shrub_rare",
+      "after": "minecraft:patch_bush"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:patch_sugar_cane",
+      "after": "minecraft:patch_pumpkin"
+    },
+    {
+      "step": 9,
+      "before": "ru_expansion:cattail_river",
+      "after": "minecraft:patch_bush"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:patch_sugar_cane",
+      "after": "minecraft:patch_pumpkin"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:patch_sugar_cane",
+      "after": "minecraft:patch_pumpkin"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:patch_sugar_cane",
+      "after": "minecraft:patch_pumpkin"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:patch_sugar_cane",
+      "after": "minecraft:patch_pumpkin"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:patch_sugar_cane",
+      "after": "minecraft:patch_pumpkin"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:patch_sugar_cane",
+      "after": "minecraft:patch_pumpkin"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:patch_berry_common",
+      "after": "ru_expansion:legacy/ru/frozen_flowers"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:patch_sugar_cane",
+      "after": "minecraft:patch_pumpkin"
+    },
+    {
+      "step": 9,
+      "before": "ru_expansion:legacy/ru/palm_tree_shrub",
+      "after": "ru_expansion:legacy/ru/oak_bush_sparse"
+    },
+    {
+      "step": 9,
+      "before": "ru_expansion:legacy/ru/palm_jungle_shrub_mix",
+      "after": "minecraft:patch_firefly_bush_near_water"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:patch_sugar_cane",
+      "after": "minecraft:patch_pumpkin"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:patch_sugar_cane",
+      "after": "minecraft:patch_pumpkin"
+    },
+    {
+      "step": 9,
+      "before": "ru_expansion:oak_willow_shrub_mix",
+      "after": "minecraft:patch_firefly_bush_swamp"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:patch_sugar_cane",
+      "after": "minecraft:patch_pumpkin"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:patch_berry_common",
+      "after": "ru_expansion:legacy/ru/azure_daisy"
+    },
+    {
+      "step": 9,
+      "before": "ru_expansion:legacy/ru/grass",
+      "after": "ru_expansion:legacy/ru/fallen_pine_tree"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:patch_sugar_cane",
+      "after": "minecraft:patch_pumpkin"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:sea_pickle",
+      "after": "minecraft:patch_firefly_bush_near_water"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:patch_sugar_cane",
+      "after": "minecraft:patch_pumpkin"
+    },
+    {
+      "step": 9,
+      "before": "ru_expansion:legacy/ru/grass",
+      "after": "ru_expansion:legacy/ru/fallen_pine_tree"
+    },
+    {
+      "step": 9,
+      "before": "ru_expansion:spruce_tree_tall_sparse",
+      "after": "minecraft:patch_bush"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:patch_sugar_cane",
+      "after": "minecraft:patch_pumpkin"
+    },
+    {
+      "step": 9,
+      "before": "ru_expansion:pine_tree_shrub_sparse",
+      "after": "minecraft:patch_bush"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:patch_sugar_cane",
+      "after": "minecraft:patch_pumpkin"
+    },
+    {
+      "step": 9,
+      "before": "ru_expansion:pine_tree_shrub_sparse",
+      "after": "minecraft:patch_bush"
+    },
+    {
+      "step": 9,
+      "before": "minecraft:patch_sugar_cane",
+      "after": "minecraft:patch_pumpkin"
+    },
+    {
+      "step": 9,
+      "before": "ru_expansion:legacy/ru/stone_bud_dense",
+      "after": "ru_expansion:legacy/ru/acacia_shrub"
+    },
+    {
+      "step": 9,
+      "before": "ru_expansion:dead_tree_shrub_short_on_stone_rare",
+      "after": "minecraft:patch_dry_grass_badlands"
+    }
+  ]
+}

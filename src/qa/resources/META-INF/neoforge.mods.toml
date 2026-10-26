@@ -1,0 +1,7 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="Private QA"
+[[mods]]
+modId="expansion_qa"
+version="1"
+displayName="Expansion QA"

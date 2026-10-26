@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/tinted_cross",
+  "textures": {
+    "cross": "ru_expansion:block/legacy/small_desert_shrub"
+  },
+  "render_type": "cutout"
+}

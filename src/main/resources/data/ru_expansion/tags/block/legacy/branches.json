@@ -1,0 +1,105 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "regions_unexplored:acacia_branch",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:baobab_branch",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:birch_branch",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:blackwood_branch",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:cypress_branch",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:cherry_branch",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:dark_oak_branch",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:dead_branch",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:eucalyptus_branch",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:joshua_beard",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:jungle_branch",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:kapok_branch",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:larch_branch",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:mangrove_branch",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:maple_branch",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:mauve_branch",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:oak_branch",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:palm_beard",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:pine_branch",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:redwood_branch",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:magnolia_branch",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:silver_birch_branch",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:socotra_branch",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:spruce_branch",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:willow_branch",
+      "required": false
+    }
+  ]
+}

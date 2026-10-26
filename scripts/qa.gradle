@@ -1,0 +1,18 @@
+allprojects {
+ afterEvaluate {
+  sourceSets {
+   qa {
+    java.srcDirs = ['src/qa/java']
+    resources.srcDirs = ['src/qa/resources']
+    compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath
+   }
+  }
+  tasks.register('qaJar', Jar) {
+   dependsOn tasks.named('qaClasses')
+   archiveBaseName = 'expansion-qa'
+   archiveVersion = '1'
+   destinationDirectory = file('build/qa')
+   from sourceSets.qa.output
+  }
+ }
+}

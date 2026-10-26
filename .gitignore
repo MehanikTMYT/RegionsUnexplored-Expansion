@@ -1,0 +1,5 @@
+/.gradle/
+/build/
+/run/
+/qa-server/
+/graphify-out/

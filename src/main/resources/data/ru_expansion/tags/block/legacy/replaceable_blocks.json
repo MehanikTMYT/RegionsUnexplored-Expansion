@@ -1,0 +1,345 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "minecraft:air",
+      "required": false
+    },
+    {
+      "id": "minecraft:amethyst_cluster",
+      "required": false
+    },
+    {
+      "id": "minecraft:azalea",
+      "required": false
+    },
+    {
+      "id": "minecraft:big_dripleaf",
+      "required": false
+    },
+    {
+      "id": "minecraft:big_dripleaf_stem",
+      "required": false
+    },
+    {
+      "id": "minecraft:brown_mushroom",
+      "required": false
+    },
+    {
+      "id": "minecraft:bubble_column",
+      "required": false
+    },
+    {
+      "id": "minecraft:cave_air",
+      "required": false
+    },
+    {
+      "id": "minecraft:cave_vines",
+      "required": false
+    },
+    {
+      "id": "minecraft:cave_vines_plant",
+      "required": false
+    },
+    {
+      "id": "minecraft:crimson_fungus",
+      "required": false
+    },
+    {
+      "id": "minecraft:dead_bush",
+      "required": false
+    },
+    {
+      "id": "minecraft:fern",
+      "required": false
+    },
+    {
+      "id": "minecraft:flowering_azalea",
+      "required": false
+    },
+    {
+      "id": "minecraft:glow_lichen",
+      "required": false
+    },
+    {
+      "id": "minecraft:kelp",
+      "required": false
+    },
+    {
+      "id": "minecraft:kelp_plant",
+      "required": false
+    },
+    {
+      "id": "minecraft:large_amethyst_bud",
+      "required": false
+    },
+    {
+      "id": "minecraft:lilac",
+      "required": false
+    },
+    {
+      "id": "minecraft:lily_pad",
+      "required": false
+    },
+    {
+      "id": "minecraft:mangrove_propagule",
+      "required": false
+    },
+    {
+      "id": "minecraft:mangrove_roots",
+      "required": false
+    },
+    {
+      "id": "minecraft:medium_amethyst_bud",
+      "required": false
+    },
+    {
+      "id": "minecraft:nether_sprouts",
+      "required": false
+    },
+    {
+      "id": "minecraft:red_mushroom",
+      "required": false
+    },
+    {
+      "id": "minecraft:sculk_vein",
+      "required": false
+    },
+    {
+      "id": "minecraft:sea_pickle",
+      "required": false
+    },
+    {
+      "id": "minecraft:seagrass",
+      "required": false
+    },
+    {
+      "id": "minecraft:small_amethyst_bud",
+      "required": false
+    },
+    {
+      "id": "minecraft:small_dripleaf",
+      "required": false
+    },
+    {
+      "id": "minecraft:sugar_cane",
+      "required": false
+    },
+    {
+      "id": "minecraft:sunflower",
+      "required": false
+    },
+    {
+      "id": "minecraft:sweet_berry_bush",
+      "required": false
+    },
+    {
+      "id": "minecraft:tall_seagrass",
+      "required": false
+    },
+    {
+      "id": "minecraft:vine",
+      "required": false
+    },
+    {
+      "id": "minecraft:void_air",
+      "required": false
+    },
+    {
+      "id": "minecraft:warped_fungus",
+      "required": false
+    },
+    {
+      "id": "minecraft:warped_roots",
+      "required": false
+    },
+    {
+      "id": "minecraft:water",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:meadow_sage",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:barley",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:barrel_cactus",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:blue_bioshroom",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:cattail",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:duckweed",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:elephant_ear",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:corpse_flower",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:green_bioshroom",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:mycotoxic_daisy",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:pink_bioshroom",
+      "required": false
+    },
+    {
+      "id": "ru_expansion:small_desert_shrub",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:spanish_moss",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:spanish_moss_plant",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:kapok_vines",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:kapok_vines_plant",
+      "required": false
+    },
+    {
+      "id": "ru_expansion:stone_bud",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:tall_blue_bioshroom",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:tall_green_bioshroom",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:tall_pink_bioshroom",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:tall_yellow_bioshroom",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:tassel",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:day_lily",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:yellow_bioshroom",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:salmonberry_bush",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:duskmelon",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:orange_coneflower",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:purple_coneflower",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:clover",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:mycotoxic_mushrooms",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:flowering_lily_pad",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:giant_lily_pad",
+      "required": false
+    },
+    {
+      "id": "#minecraft:flowers",
+      "required": false
+    },
+    {
+      "id": "#minecraft:leaves",
+      "required": false
+    },
+    {
+      "id": "#minecraft:replaceable_by_trees",
+      "required": false
+    },
+    {
+      "id": "#minecraft:saplings",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:brimsprout",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:cobalt_roots",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:glistering_sprout",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:glistering_fern",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:glistering_bloom",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:glister_bulb",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:glister_spire",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:mycotoxic_grass",
+      "required": false
+    },
+    {
+      "id": "#ru_expansion:legacy/branches",
+      "required": false
+    },
+    {
+      "id": "#ru_expansion:legacy/shrubs",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "type": "lithostitched:add_features",
+  "biomes": [],
+  "features": "regions_unexplored:vanilla_changes/forest_flowers",
+  "predicate": {
+    "type": "regions_unexplored:config",
+    "key": "vanilla_changes/forest_flowers"
+  },
+  "step": "vegetal_decoration"
+}

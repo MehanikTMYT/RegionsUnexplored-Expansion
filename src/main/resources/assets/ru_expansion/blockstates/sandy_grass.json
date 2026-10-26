@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "is_red=false": {
+      "model": "ru_expansion:block/legacy/sandy_grass"
+    },
+    "is_red=true": {
+      "model": "ru_expansion:block/legacy/red_sandy_grass"
+    }
+  }
+}
